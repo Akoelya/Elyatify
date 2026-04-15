@@ -45,7 +45,7 @@ const albums = [
     cover: ["#db2777", "#f97316"],
     songs: [
       { title: "Before",                       duration: "3:54", pattern: ["F4:0.5","A4:0.5","C5:1","E5:0.5"],        bpm: 88, liked: false, audio: "music/Nicole/Before.mp3" },
-      { title: "High School in Jakarta",        duration: "3:40", pattern: ["G4:0.5","B4:0.5","D5:1","G5:0.5"],       bpm: 92, liked: false, audio: "music/Nicole/High School In Jakarta.mp3" },
+      { title: "High School In Jakarta",        duration: "3:40", pattern: ["G4:0.5","B4:0.5","D5:1","G5:0.5"],       bpm: 92, liked: false, audio: "music/Nicole/High School In Jakarta.mp3" },
       { title: "Backburner",                    duration: "3:53", pattern: ["E4:0.75","G4:0.75","A4:0.75","B4:0.75"],  bpm: 96, liked: false, audio: "music/Nicole/Backburner.mp3" },
       { title: "Keeping Tabs",                  duration: "2:58", pattern: ["C5:0.5","B4:0.5","A4:1","G4:1"],         bpm: 90, liked: false, audio: "music/Nicole/Keeping Tabs.mp3" },
       { title: "The Apartment We Won't Share",  duration: "2:30", pattern: ["D4:0.5","F4:0.5","A4:1","C5:0.5"],       bpm: 86, liked: false, audio: "music/Nicole/The Apartment We Won't Share.mp3" }
