@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<tt xml:lang="en" xmlns="http://www.w3.org/ns/ttml" xmlns:ttm="http://www.w3.org/ns/ttml#metadata" xmlns:tts="http://www.w3.org/ns/ttml#styling" xmlns:ttp="http://www.w3.org/ns/ttml#parameter" ttp:profile="http://www.w3.org/TR/profile/sdp-us" >
+<head>
+<styling>
+<style xml:id="s1" tts:textAlign="center" tts:extent="90% 90%" tts:origin="5% 5%" tts:displayAlign="after"/>
+<style xml:id="s2" tts:fontSize=".72c" tts:backgroundColor="black" tts:color="white"/>
+</styling>
+<layout>
+<region xml:id="r1" style="s1"/>
+</layout>
+</head>
+<body region="r1">
+<div>
+<p begin="00:00:01.330" end="00:00:17.160" style="s2">[Music]</p>
+<p begin="00:00:15.080" end="00:00:20.119" style="s2">we could leave the Christmas lights up</p>
+<p begin="00:00:17.160" end="00:00:20.119" style="s2">till</p>
+<p begin="00:00:21.119" end="00:00:26.800" style="s2">January this is our place we make the</p>
+<p begin="00:00:26.880" end="00:00:34.320" style="s2">rules and there&#39;s a dazzling Haze and</p>
+<p begin="00:00:30.119" end="00:00:34.320" style="s2">serious way about your</p>
+<p begin="00:00:34.800" end="00:00:41.000" style="s2">dear have I only 20 seconds 20</p>
+<p begin="00:00:41.120" end="00:00:47.760" style="s2">years can I go where you</p>
+<p begin="00:00:47.920" end="00:00:53.280" style="s2">go can we</p>
+<p begin="00:00:50.079" end="00:00:58.719" style="s2">always be this</p>
+<p begin="00:00:53.280" end="00:01:01.920" style="s2">close forever and ever and H take me out</p>
+<p begin="00:00:58.719" end="00:01:01.920" style="s2">and take me h</p>
+<p begin="00:01:02.960" end="00:01:08.119" style="s2">you&#39;re my my my</p>
+<p begin="00:01:08.439" end="00:01:13.170" style="s2">my</p>
+<p begin="00:01:09.890" end="00:01:13.170" style="s2">[Music]</p>
+<p begin="00:01:17.200" end="00:01:23.479" style="s2">lover we could let our friends crash in</p>
+<p begin="00:01:20.840" end="00:01:23.479" style="s2">the living</p>
+<p begin="00:01:24.159" end="00:01:30.920" style="s2">room this is our place we make the</p>
+<p begin="00:01:28.840" end="00:01:33.799" style="s2">call</p>
+<p begin="00:01:30.920" end="00:01:37.320" style="s2">and I&#39;m highly suspicious that everyone</p>
+<p begin="00:01:33.799" end="00:01:40.840" style="s2">who sees you wants</p>
+<p begin="00:01:37.320" end="00:01:44.200" style="s2">you loved you three Summers now honey</p>
+<p begin="00:01:40.840" end="00:01:46.280" style="s2">but I want them</p>
+<p begin="00:01:44.200" end="00:01:50.920" style="s2">all can I</p>
+<p begin="00:01:46.280" end="00:01:50.920" style="s2">go where you</p>
+<p begin="00:01:51.040" end="00:01:56.320" style="s2">go can we</p>
+<p begin="00:01:53.159" end="00:02:02.039" style="s2">always be this</p>
+<p begin="00:01:56.320" end="00:02:03.439" style="s2">close forever and ever take me out and</p>
+<p begin="00:02:02.039" end="00:02:10.360" style="s2">take me</p>
+<p begin="00:02:03.439" end="00:02:10.360" style="s2">home for ever and ever you&#39;re my my</p>
+<p begin="00:02:11.520" end="00:02:18.560" style="s2">my lover ladies and gentlemen will you</p>
+<p begin="00:02:15.640" end="00:02:22.120" style="s2">please stand with every guitar string</p>
+<p begin="00:02:18.560" end="00:02:24.640" style="s2">scar on my hand I take this magnetic</p>
+<p begin="00:02:22.120" end="00:02:26.440" style="s2">force of a man to be</p>
+<p begin="00:02:24.640" end="00:02:29.599" style="s2">my</p>
+<p begin="00:02:26.440" end="00:02:30.920" style="s2">love my heart&#39;s been forro and yours has</p>
+<p begin="00:02:29.599" end="00:02:34.319" style="s2">been</p>
+<p begin="00:02:30.920" end="00:02:38.640" style="s2">all SW that ends well to end up with you</p>
+<p begin="00:02:34.319" end="00:02:40.239" style="s2">swear to be over dramatic and true to</p>
+<p begin="00:02:38.640" end="00:02:44.000" style="s2">my</p>
+<p begin="00:02:40.239" end="00:02:46.400" style="s2">lover and you&#39;ll say all your dirtiest</p>
+<p begin="00:02:44.000" end="00:02:49.840" style="s2">jokes for</p>
+<p begin="00:02:46.400" end="00:02:52.720" style="s2">me and at every</p>
+<p begin="00:02:49.840" end="00:02:54.239" style="s2">table I&#39;ll save you a</p>
+<p begin="00:02:52.720" end="00:03:01.760" style="s2">seat</p>
+<p begin="00:02:54.239" end="00:03:01.760" style="s2">love you love go where you go</p>
+<p begin="00:03:02.080" end="00:03:09.200" style="s2">can we</p>
+<p begin="00:03:03.239" end="00:03:13.879" style="s2">always be this close well ever and never</p>
+<p begin="00:03:09.200" end="00:03:18.599" style="s2">and hope take me out and take me</p>
+<p begin="00:03:13.879" end="00:03:18.599" style="s2">home ever and ever you&#39;re</p>
+<p begin="00:03:21.680" end="00:03:25.560" style="s2">my oh you&#39;re</p>
+<p begin="00:03:28.680" end="00:03:32.640" style="s2">my in your</p>
+<p begin="00:03:35.560" end="00:03:38.560" style="s2">M</p>
+<p begin="00:03:40.360" end="00:03:43.360" style="s2">lover</p>
+</div>
+</body>
+</tt>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<tt xml:lang="en" xmlns="http://www.w3.org/ns/ttml" xmlns:ttm="http://www.w3.org/ns/ttml#metadata" xmlns:tts="http://www.w3.org/ns/ttml#styling" xmlns:ttp="http://www.w3.org/ns/ttml#parameter" ttp:profile="http://www.w3.org/TR/profile/sdp-us" >
+<head>
+<styling>
+<style xml:id="s1" tts:textAlign="center" tts:extent="90% 90%" tts:origin="5% 5%" tts:displayAlign="after"/>
+<style xml:id="s2" tts:fontSize=".72c" tts:backgroundColor="black" tts:color="white"/>
+</styling>
+<layout>
+<region xml:id="r1" style="s1"/>
+</layout>
+</head>
+<body region="r1">
+<div>
+<p begin="00:00:01.470" end="00:00:09.930" style="s2">[Music]</p>
+<p begin="00:00:13.840" end="00:00:17.920" style="s2">he left without saying goodbye</p>
+<p begin="00:00:18.720" end="00:00:22.070" style="s2">don&#39;t</p>
+<p begin="00:00:19.720" end="00:00:25.480" style="s2">cry don&#39;t</p>
+<p begin="00:00:22.070" end="00:00:28.460" style="s2">[Music]</p>
+<p begin="00:00:25.480" end="00:00:52.079" style="s2">cry inside</p>
+<p begin="00:00:28.460" end="00:00:53.730" style="s2">[Music]</p>
+<p begin="00:00:52.079" end="00:01:08.319" style="s2">so i wish</p>
+<p begin="00:00:53.730" end="00:01:08.319" style="s2">[Music]</p>
+<p begin="00:01:08.400" end="00:01:20.720" style="s2">i&#39;m still keeping</p>
+<p begin="00:01:12.030" end="00:01:20.720" style="s2">[Music]</p>
+<p begin="00:01:20.880" end="00:01:25.640" style="s2">taps on how i might be feeling</p>
+<p begin="00:01:32.799" end="00:01:36.920" style="s2">i don&#39;t even know</p>
+<p begin="00:01:37.410" end="00:01:44.299" style="s2">[Laughter]</p>
+<p begin="00:01:38.220" end="00:01:44.299" style="s2">[Music]</p>
+<p begin="00:01:46.880" end="00:01:56.319" style="s2">[Music]</p>
+<p begin="00:01:56.960" end="00:02:03.180" style="s2">you say the wrong thing every time you</p>
+<p begin="00:01:59.200" end="00:02:20.800" style="s2">talk the red flies</p>
+<p begin="00:02:03.180" end="00:02:22.600" style="s2">[Music]</p>
+<p begin="00:02:20.800" end="00:02:30.830" style="s2">for</p>
+<p begin="00:02:22.600" end="00:02:30.830" style="s2">[Music]</p>
+<p begin="00:02:34.070" end="00:02:47.129" style="s2">[Music]</p>
+<p begin="00:02:49.120" end="00:02:55.449" style="s2">i need to get over you</p>
+<p begin="00:02:52.180" end="00:02:55.449" style="s2">[Music]</p>
+</div>
+</body>
+</tt>

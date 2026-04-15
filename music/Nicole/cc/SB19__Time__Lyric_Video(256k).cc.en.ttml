@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<tt xml:lang="en" xmlns="http://www.w3.org/ns/ttml" xmlns:ttm="http://www.w3.org/ns/ttml#metadata" xmlns:tts="http://www.w3.org/ns/ttml#styling" xmlns:ttp="http://www.w3.org/ns/ttml#parameter" ttp:profile="http://www.w3.org/TR/profile/sdp-us" >
+<head>
+<styling>
+<style xml:id="s1" tts:textAlign="center" tts:extent="90% 90%" tts:origin="5% 5%" tts:displayAlign="after"/>
+<style xml:id="s2" tts:fontSize=".72c" tts:backgroundColor="black" tts:color="white"/>
+</styling>
+<layout>
+<region xml:id="r1" style="s1"/>
+</layout>
+</head>
+<body region="r1">
+<div>
+<p begin="00:00:04.004" end="00:00:05.672" style="s2">Rotting in bed</p>
+<p begin="00:00:05.672" end="00:00:07.632" style="s2">Numb and upset</p>
+<p begin="00:00:07.632" end="00:00:11.844" style="s2">The hands on the clock<br />are moving along and</p>
+<p begin="00:00:11.844" end="00:00:13.971" style="s2">Feels like I&#39;m dead</p>
+<p begin="00:00:13.971" end="00:00:15.931" style="s2">But I&#39;m here instead</p>
+<p begin="00:00:15.931" end="00:00:17.849" style="s2">Please make it stop,</p>
+<p begin="00:00:17.849" end="00:00:20.143" style="s2">I&#39;m always wrong and</p>
+<p begin="00:00:20.143" end="00:00:27.650" style="s2">Stuck inside my never-ending thoughts</p>
+<p begin="00:00:27.650" end="00:00:34.489" style="s2">I&#39;m trying hard &#39;cos I know what it costs</p>
+<p begin="00:00:34.489" end="00:00:37.658" style="s2">&#39;Cos one day we&#39;ll run out of</p>
+<p begin="00:00:37.658" end="00:00:38.701" style="s2">Time</p>
+<p begin="00:00:38.701" end="00:00:42.663" style="s2">Memories, we&#39;ll leave them behind</p>
+<p begin="00:00:42.663" end="00:00:45.707" style="s2">Many things we can&#39;t control</p>
+<p begin="00:00:45.707" end="00:00:50.378" style="s2">I hope you know It&#39;s better to try</p>
+<p begin="00:00:50.378" end="00:00:54.173" style="s2">&#39;Cos one day we&#39;ll run out of..</p>
+<p begin="00:00:54.173" end="00:00:56.008" style="s2">All of these are natural</p>
+<p begin="00:00:56.008" end="00:00:57.593" style="s2">No one&#39;s really in control, but</p>
+<p begin="00:00:57.593" end="00:00:59.761" style="s2">We live a little &#39;cos we know</p>
+<p begin="00:00:59.761" end="00:01:01.554" style="s2">When we vanish, we don&#39;t really go</p>
+<p begin="00:01:01.554" end="00:01:03.056" style="s2">So l try to run an extra mile</p>
+<p begin="00:01:03.056" end="00:01:04.265" style="s2">Hoping for a sign</p>
+<p begin="00:01:04.265" end="00:01:05.183" style="s2">If there isn&#39;t one</p>
+<p begin="00:01:05.183" end="00:01:06.309" style="s2">Then, I&#39;m leaving mine</p>
+<p begin="00:01:06.309" end="00:01:07.393" style="s2">And for those behind</p>
+<p begin="00:01:07.393" end="00:01:08.269" style="s2">Seek and you will find</p>
+<p begin="00:01:08.269" end="00:01:10.354" style="s2">There&#39;s no reason not to try</p>
+<p begin="00:01:10.354" end="00:01:12.105" style="s2">Watching everything from the backseat,</p>
+<p begin="00:01:12.105" end="00:01:13.690" style="s2">It&#39;s beautiful</p>
+<p begin="00:01:13.690" end="00:01:15.483" style="s2">But at times it gets really ugly,</p>
+<p begin="00:01:15.483" end="00:01:17.443" style="s2">You already know what to do</p>
+<p begin="00:01:17.443" end="00:01:19.528" style="s2">When we&#39;ve got nothing to lose</p>
+<p begin="00:01:19.528" end="00:01:21.697" style="s2">What we&#39;re not changing, we choose</p>
+<p begin="00:01:21.697" end="00:01:22.865" style="s2">Fighting for whatever cause</p>
+<p begin="00:01:22.865" end="00:01:24.449" style="s2">If the light&#39;s dying,</p>
+<p begin="00:01:24.449" end="00:01:26.576" style="s2">Don&#39;t you ever cease to refuse</p>
+<p begin="00:01:26.576" end="00:01:34.875" style="s2">Stuck inside my never-ending thoughts</p>
+<p begin="00:01:34.875" end="00:01:40.839" style="s2">I&#39;m trying hard &#39;cos I know what it costs</p>
+<p begin="00:01:40.839" end="00:01:44.008" style="s2">&#39;Cos one day we&#39;ll run out of</p>
+<p begin="00:01:44.008" end="00:01:45.218" style="s2">Time</p>
+<p begin="00:01:45.218" end="00:01:49.221" style="s2">Memories, we&#39;ll leave them behind</p>
+<p begin="00:01:49.221" end="00:01:52.182" style="s2">Many things we can&#39;t control</p>
+<p begin="00:01:52.182" end="00:01:57.270" style="s2">I hope you know It&#39;s better to try</p>
+<p begin="00:01:57.270" end="00:02:00.314" style="s2">&#39;Cos one day we&#39;ll run out of</p>
+<p begin="00:02:00.314" end="00:02:01.398" style="s2">Time</p>
+<p begin="00:02:01.398" end="00:02:05.485" style="s2">Memories, we&#39;ll leave them behind</p>
+<p begin="00:02:05.485" end="00:02:08.405" style="s2">Darling, when push comes to shove</p>
+<p begin="00:02:08.405" end="00:02:10.490" style="s2">Your best is enough</p>
+<p begin="00:02:10.490" end="00:02:13.451" style="s2">It won&#39;t hurt to try</p>
+<p begin="00:02:13.451" end="00:02:15.661" style="s2">&#39;Cos one day we&#39;ll run out of...</p>
+<p begin="00:02:15.661" end="00:02:17.329" style="s2">Time and time again</p>
+<p begin="00:02:17.329" end="00:02:19.706" style="s2">It rains things I don&#39;t understand</p>
+<p begin="00:02:19.706" end="00:02:21.541" style="s2">I&#39;m drenched all over</p>
+<p begin="00:02:21.541" end="00:02:23.918" style="s2">Still, I endure all I can</p>
+<p begin="00:02:23.918" end="00:02:25.294" style="s2">And I&#39;m well aware</p>
+<p begin="00:02:25.294" end="00:02:28.089" style="s2">There&#39;s no reset in this world</p>
+<p begin="00:02:28.089" end="00:02:29.757" style="s2">So, I&#39;ll never ever walk away</p>
+<p begin="00:02:29.757" end="00:02:31.800" style="s2">With stones left unturned</p>
+<p begin="00:02:31.800" end="00:02:34.344" style="s2">&#39;Cos if I&#39;m leaving anyway</p>
+<p begin="00:02:34.344" end="00:02:36.471" style="s2">I&#39;m spending every day</p>
+<p begin="00:02:36.471" end="00:02:38.264" style="s2">Scattering stars in the night sky</p>
+<p begin="00:02:38.264" end="00:02:39.557" style="s2">Hoping it&#39;ll lead the way</p>
+<p begin="00:02:39.557" end="00:02:41.350" style="s2">For better days</p>
+<p begin="00:02:41.350" end="00:02:43.310" style="s2">Savor every moment with me</p>
+<p begin="00:02:43.310" end="00:02:48.565" style="s2">While we&#39;re here<br />&#39;Cos I know one day</p>
+<p begin="00:02:48.565" end="00:02:50.483" style="s2">Time</p>
+<p begin="00:02:50.483" end="00:02:54.362" style="s2">Memories, we&#39;ll leave them behind</p>
+<p begin="00:02:54.362" end="00:02:57.573" style="s2">Many things we can&#39;t control</p>
+<p begin="00:02:57.573" end="00:03:02.702" style="s2">And I hope you know It&#39;s better to try</p>
+<p begin="00:03:02.702" end="00:03:05.580" style="s2">&#39;Cos one day we&#39;ll run out of...</p>
+<p begin="00:03:08.207" end="00:03:13.086" style="s2">Time<br />Memories, we&#39;ll leave them behind</p>
+<p begin="00:03:13.086" end="00:03:15.880" style="s2">Many things we can&#39;t control</p>
+<p begin="00:03:15.880" end="00:03:21.052" style="s2">I hope you know it&#39;s better to try</p>
+<p begin="00:03:21.052" end="00:03:25.264" style="s2">&#39;Cos one day we&#39;ll run out of time</p>
+<p begin="00:03:25.264" end="00:03:29.392" style="s2">Memories, we&#39;ll leave them behind</p>
+<p begin="00:03:29.392" end="00:03:32.311" style="s2">Darling, when push comes to shove</p>
+<p begin="00:03:32.311" end="00:03:34.355" style="s2">Your best is enough</p>
+<p begin="00:03:34.355" end="00:03:37.441" style="s2">It won&#39;t hurt to try</p>
+<p begin="00:03:37.441" end="00:03:40.110" style="s2">&#39;Cos one day we&#39;ll run out of...</p>
+</div>
+</body>
+</tt>

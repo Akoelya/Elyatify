@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<tt xml:lang="en" xmlns="http://www.w3.org/ns/ttml" xmlns:ttm="http://www.w3.org/ns/ttml#metadata" xmlns:tts="http://www.w3.org/ns/ttml#styling" xmlns:ttp="http://www.w3.org/ns/ttml#parameter" ttp:profile="http://www.w3.org/TR/profile/sdp-us" >
+<head>
+<styling>
+<style xml:id="s1" tts:textAlign="center" tts:extent="90% 90%" tts:origin="5% 5%" tts:displayAlign="after"/>
+<style xml:id="s2" tts:fontSize=".72c" tts:backgroundColor="black" tts:color="white"/>
+</styling>
+<layout>
+<region xml:id="r1" style="s1"/>
+</layout>
+</head>
+<body region="r1">
+<div>
+<p begin="00:00:01.970" end="00:00:05.870" style="s2">[Music]</p>
+<p begin="00:00:18.199" end="00:00:25.439" style="s2">cor</p>
+<p begin="00:00:20.279" end="00:00:25.439" style="s2">and the cour manini</p>
+<p begin="00:00:27.730" end="00:00:30.969" style="s2">[Music]</p>
+<p begin="00:00:31.359" end="00:00:35.320" style="s2">so I don&#39;t</p>
+<p begin="00:00:34.180" end="00:00:39.079" style="s2">[Music]</p>
+<p begin="00:00:35.320" end="00:00:39.079" style="s2">love I&#39;m</p>
+<p begin="00:00:41.210" end="00:00:46.549" style="s2">[Music]</p>
+<p begin="00:00:56.600" end="00:01:06.400" style="s2">be cuz I can help</p>
+<p begin="00:01:00.879" end="00:01:06.400" style="s2">somebody&#39;s hold than you</p>
+<p begin="00:01:07.710" end="00:01:16.000" style="s2">[Music]</p>
+<p begin="00:01:10.240" end="00:01:21.040" style="s2">tonight cuz I can help myself somebody&#39;s</p>
+<p begin="00:01:16.000" end="00:01:21.040" style="s2">home you tonight</p>
+<p begin="00:01:22.180" end="00:01:27.019" style="s2">[Music]</p>
+<p begin="00:01:29.360" end="00:01:32.430" style="s2">[Music]</p>
+<p begin="00:01:36.620" end="00:01:51.200" style="s2">[Music]</p>
+<p begin="00:01:47.360" end="00:01:51.200" style="s2">I don&#39;t want</p>
+<p begin="00:01:56.160" end="00:01:59.260" style="s2">[Music]</p>
+<p begin="00:02:06.119" end="00:02:14.959" style="s2">cuz I can help</p>
+<p begin="00:02:08.479" end="00:02:14.959" style="s2">myself somebody&#39;s holding you</p>
+<p begin="00:02:16.700" end="00:02:24.519" style="s2">[Music]</p>
+<p begin="00:02:18.840" end="00:02:29.680" style="s2">tonight cuz I can help myself somebody&#39;s</p>
+<p begin="00:02:24.519" end="00:02:29.680" style="s2">holding you tonight</p>
+<p begin="00:02:33.100" end="00:02:36.280" style="s2">[Applause]</p>
+<p begin="00:02:56.680" end="00:02:59.680" style="s2">la</p>
+<p begin="00:03:00.959" end="00:03:09.799" style="s2">cuz I can help myself somebody&#39;s</p>
+<p begin="00:03:05.680" end="00:03:09.799" style="s2">holding you</p>
+<p begin="00:03:13.680" end="00:03:23.100" style="s2">tonight cuz I can help myself somebody&#39;s</p>
+<p begin="00:03:18.879" end="00:03:26.350" style="s2">hard than you</p>
+<p begin="00:03:23.100" end="00:03:26.350" style="s2">[Music]</p>
+<p begin="00:03:27.400" end="00:03:33.120" style="s2">tonight cuz I can help myself myself</p>
+<p begin="00:03:31.720" end="00:03:37.120" style="s2">somebody&#39;s</p>
+<p begin="00:03:33.120" end="00:03:37.120" style="s2">holding you</p>
+</div>
+</body>
+</tt>

@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<tt xml:lang="fil" xmlns="http://www.w3.org/ns/ttml" xmlns:ttm="http://www.w3.org/ns/ttml#metadata" xmlns:tts="http://www.w3.org/ns/ttml#styling" xmlns:ttp="http://www.w3.org/ns/ttml#parameter" ttp:profile="http://www.w3.org/TR/profile/sdp-us" >
+<head>
+<styling>
+<style xml:id="s1" tts:textAlign="center" tts:extent="90% 90%" tts:origin="5% 5%" tts:displayAlign="after"/>
+<style xml:id="s2" tts:fontSize=".72c" tts:backgroundColor="black" tts:color="white"/>
+</styling>
+<layout>
+<region xml:id="r1" style="s1"/>
+</layout>
+</head>
+<body region="r1">
+<div>
+<p begin="00:00:06.200" end="00:00:11.660" style="s2">nakakalimutan pati bahay</p>
+<p begin="00:00:10.040" end="00:00:14.000" style="s2">gumuguho</p>
+<p begin="00:00:11.660" end="00:00:18.600" style="s2">[Musika]</p>
+<p begin="00:00:14.000" end="00:00:22.000" style="s2">inaalay mga kaputol na</p>
+<p begin="00:00:18.600" end="00:00:25.760" style="s2">nahuhulog lahat sila</p>
+<p begin="00:00:22.000" end="00:00:27.800" style="s2">nagpapatuloy ako&#39;y di</p>
+<p begin="00:00:25.760" end="00:00:32.599" style="s2">makaalis</p>
+<p begin="00:00:27.800" end="00:00:41.040" style="s2">kinabukasan walang tuloy kung wala ka</p>
+<p begin="00:00:32.599" end="00:00:41.040" style="s2">wala ka kapit kahit di na Mat mo</p>
+<p begin="00:00:41.680" end="00:00:50.000" style="s2">m nak mo ang kul na</p>
+<p begin="00:00:47.480" end="00:00:53.760" style="s2">iyang</p>
+<p begin="00:00:50.000" end="00:00:53.760" style="s2">hin pigilan</p>
+<p begin="00:00:55.559" end="00:00:59.559" style="s2">nguso Ango</p>
+<p begin="00:01:00.079" end="00:01:05.479" style="s2">diw</p>
+<p begin="00:01:01.760" end="00:01:10.200" style="s2">maibalik babalik pa</p>
+<p begin="00:01:05.479" end="00:01:14.560" style="s2">sayo mapait na n</p>
+<p begin="00:01:10.200" end="00:01:16.759" style="s2">karaan puso ang nagbura</p>
+<p begin="00:01:14.560" end="00:01:21.840" style="s2">ikaw ni</p>
+<p begin="00:01:16.759" end="00:01:26.520" style="s2">larawan o isang anghel</p>
+<p begin="00:01:21.840" end="00:01:30.280" style="s2">magkabakas ulo yan na kong lum lumbog sa</p>
+<p begin="00:01:26.520" end="00:01:30.280" style="s2">lupang kinatatayuan</p>
+<p begin="00:01:30.600" end="00:01:37.600" style="s2">luha mo Saab ko ang tanging</p>
+<p begin="00:01:41.320" end="00:01:44.880" style="s2">inaasa</p>
+<p begin="00:01:43.240" end="00:01:50.920" style="s2">angang</p>
+<p begin="00:01:44.880" end="00:01:55.360" style="s2">bha pagaw mo ang kunay ng mundo iyong</p>
+<p begin="00:01:50.920" end="00:01:57.719" style="s2">gala hinahangan mahirap pigilan ang</p>
+<p begin="00:01:55.360" end="00:02:02.079" style="s2">pusong</p>
+<p begin="00:01:57.719" end="00:02:10.039" style="s2">Ikaw kaya Haya ang umang</p>
+<p begin="00:02:02.079" end="00:02:15.480" style="s2">iyon Di mo na ibalik babalik pa sayo</p>
+<p begin="00:02:10.039" end="00:02:23.280" style="s2">kalangitan araw at ba lahat ay</p>
+<p begin="00:02:15.480" end="00:02:23.280" style="s2">sinumpa dug pawis din Nam maalis ko paay</p>
+<p begin="00:02:23.319" end="00:02:31.840" style="s2">Nakatakda kahit na Sandali sang sakit</p>
+<p begin="00:02:28.200" end="00:02:31.840" style="s2">mayap ka muli</p>
+<p begin="00:02:39.760" end="00:02:43.620" style="s2">kit</p>
+<p begin="00:02:41.680" end="00:02:46.040" style="s2">kahit</p>
+<p begin="00:02:43.620" end="00:02:52.400" style="s2">[Musika]</p>
+<p begin="00:02:46.040" end="00:02:54.840" style="s2">matu tinakaw mo ang kulay ng</p>
+<p begin="00:02:52.400" end="00:03:00.159" style="s2">iyong</p>
+<p begin="00:02:54.840" end="00:03:04.519" style="s2">hinang pikan akus k</p>
+<p begin="00:03:00.159" end="00:03:07.519" style="s2">kaya hayaang bumagyo</p>
+<p begin="00:03:04.519" end="00:03:07.519" style="s2">iwan</p>
+<p begin="00:03:07.879" end="00:03:29.920" style="s2">mabalik pareng sio</p>
+<p begin="00:03:10.850" end="00:03:31.700" style="s2">[Musika]</p>
+<p begin="00:03:29.920" end="00:03:38.039" style="s2">c</p>
+<p begin="00:03:31.700" end="00:03:38.039" style="s2">[Musika]</p>
+<p begin="00:03:42.900" end="00:03:47.150" style="s2">[Musika]</p>
+</div>
+</body>
+</tt>

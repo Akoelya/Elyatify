@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<tt xml:lang="en" xmlns="http://www.w3.org/ns/ttml" xmlns:ttm="http://www.w3.org/ns/ttml#metadata" xmlns:tts="http://www.w3.org/ns/ttml#styling" xmlns:ttp="http://www.w3.org/ns/ttml#parameter" ttp:profile="http://www.w3.org/TR/profile/sdp-us" >
+<head>
+<styling>
+<style xml:id="s1" tts:textAlign="center" tts:extent="90% 90%" tts:origin="5% 5%" tts:displayAlign="after"/>
+<style xml:id="s2" tts:fontSize=".72c" tts:backgroundColor="black" tts:color="white"/>
+</styling>
+<layout>
+<region xml:id="r1" style="s1"/>
+</layout>
+</head>
+<body region="r1">
+<div>
+<p begin="00:00:00.200" end="00:00:14.480" style="s2">[Music]</p>
+<p begin="00:00:11.040" end="00:00:16.640" style="s2">i can&#39;t lie it feels nice that you&#39;re</p>
+<p begin="00:00:14.480" end="00:00:20.000" style="s2">calling</p>
+<p begin="00:00:16.640" end="00:00:22.320" style="s2">you sound sad and alone and you&#39;re</p>
+<p begin="00:00:20.000" end="00:00:25.840" style="s2">stalling</p>
+<p begin="00:00:22.320" end="00:00:27.199" style="s2">and for once i don&#39;t care about what you</p>
+<p begin="00:00:25.840" end="00:00:31.640" style="s2">want</p>
+<p begin="00:00:27.199" end="00:00:31.640" style="s2">as long as we keep talking</p>
+<p begin="00:00:33.280" end="00:00:38.719" style="s2">i mean you gotta admit the history&#39;s</p>
+<p begin="00:00:36.719" end="00:00:41.280" style="s2">kind of unmatched</p>
+<p begin="00:00:38.719" end="00:00:45.800" style="s2">asian calvinism</p>
+<p begin="00:00:41.280" end="00:00:45.800" style="s2">we made it out of that</p>
+<p begin="00:00:52.559" end="00:00:56.239" style="s2">hope he doesn&#39;t strike me</p>
+<p begin="00:00:57.039" end="00:01:05.119" style="s2">the down dolls are dead to me the way</p>
+<p begin="00:01:00.480" end="00:01:10.240" style="s2">you should be too but you bring them up</p>
+<p begin="00:01:05.119" end="00:01:13.520" style="s2">along with how much i [ __ ] miss you</p>
+<p begin="00:01:10.240" end="00:01:16.000" style="s2">maybe i&#39;m just not better than this i</p>
+<p begin="00:01:13.520" end="00:01:19.200" style="s2">haven&#39;t tried</p>
+<p begin="00:01:16.000" end="00:01:20.970" style="s2">maybe life&#39;s less romantic when i don&#39;t</p>
+<p begin="00:01:19.200" end="00:01:22.159" style="s2">want to die</p>
+<p begin="00:01:20.970" end="00:01:26.310" style="s2">[Music]</p>
+<p begin="00:01:22.159" end="00:01:28.640" style="s2">you think i&#39;d be a fast learner</p>
+<p begin="00:01:26.310" end="00:01:31.640" style="s2">[Music]</p>
+<p begin="00:01:28.640" end="00:01:31.640" style="s2">up</p>
+<p begin="00:01:33.800" end="00:01:46.640" style="s2">[Music]</p>
+<p begin="00:01:42.399" end="00:01:48.079" style="s2">it&#39;s pathetic but at least you are too</p>
+<p begin="00:01:46.640" end="00:01:49.520" style="s2">i don&#39;t know</p>
+<p begin="00:01:48.079" end="00:01:55.420" style="s2">what to do</p>
+<p begin="00:01:49.520" end="00:02:01.850" style="s2">i don&#39;t like anyone except sometimes you</p>
+<p begin="00:01:55.420" end="00:02:01.850" style="s2">[Music]</p>
+<p begin="00:02:02.000" end="00:02:08.959" style="s2">how do you feel lucky and appalled at</p>
+<p begin="00:02:05.280" end="00:02:12.160" style="s2">the same time after everything you put</p>
+<p begin="00:02:08.959" end="00:02:14.480" style="s2">me through i somehow still believe in</p>
+<p begin="00:02:12.160" end="00:02:14.480" style="s2">you</p>
+<p begin="00:02:14.640" end="00:02:20.640" style="s2">[Music]</p>
+<p begin="00:02:17.280" end="00:02:25.360" style="s2">but i know in a week or so you&#39;ll fade</p>
+<p begin="00:02:20.640" end="00:02:28.160" style="s2">away again and i&#39;ll wish that i cared</p>
+<p begin="00:02:25.360" end="00:02:30.239" style="s2">hey are you still there</p>
+<p begin="00:02:28.160" end="00:02:35.720" style="s2">good</p>
+<p begin="00:02:30.239" end="00:02:35.720" style="s2">maybe i&#39;m just not better than this</p>
+<p begin="00:02:36.000" end="00:02:40.360" style="s2">maybe you&#39;ll finally choose</p>
+<p begin="00:02:59.280" end="00:03:02.519" style="s2">it was</p>
+<p begin="00:03:04.000" end="00:03:07.000" style="s2">is</p>
+<p begin="00:03:27.760" end="00:03:30.760" style="s2">oh</p>
+<p begin="00:03:39.500" end="00:03:46.680" style="s2">[Music]</p>
+<p begin="00:03:41.519" end="00:03:46.680" style="s2">as long as you still think of me</p>
+<p begin="00:03:47.660" end="00:03:51.220" style="s2">[Music]</p>
+</div>
+</body>
+</tt>

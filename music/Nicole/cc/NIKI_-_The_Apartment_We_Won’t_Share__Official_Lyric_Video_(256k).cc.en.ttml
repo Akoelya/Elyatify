@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<tt xml:lang="en" xmlns="http://www.w3.org/ns/ttml" xmlns:ttm="http://www.w3.org/ns/ttml#metadata" xmlns:tts="http://www.w3.org/ns/ttml#styling" xmlns:ttp="http://www.w3.org/ns/ttml#parameter" ttp:profile="http://www.w3.org/TR/profile/sdp-us" >
+<head>
+<styling>
+<style xml:id="s1" tts:textAlign="center" tts:extent="90% 90%" tts:origin="5% 5%" tts:displayAlign="after"/>
+<style xml:id="s2" tts:fontSize=".72c" tts:backgroundColor="black" tts:color="white"/>
+</styling>
+<layout>
+<region xml:id="r1" style="s1"/>
+</layout>
+</head>
+<body region="r1">
+<div>
+<p begin="00:00:01.770" end="00:00:12.900" style="s2">[Music]</p>
+<p begin="00:00:12.960" end="00:00:15.599" style="s2">the</p>
+<p begin="00:00:14.000" end="00:00:17.840" style="s2">apartment</p>
+<p begin="00:00:15.599" end="00:00:23.519" style="s2">we won&#39;t share</p>
+<p begin="00:00:17.840" end="00:00:24.480" style="s2">i wonder which side wife lives there</p>
+<p begin="00:00:23.519" end="00:00:28.480" style="s2">have</p>
+<p begin="00:00:24.480" end="00:00:32.239" style="s2">the windows decipher the stairs through</p>
+<p begin="00:00:28.480" end="00:00:34.000" style="s2">the bricks and the walls known to hide</p>
+<p begin="00:00:32.239" end="00:00:37.600" style="s2">the affairs</p>
+<p begin="00:00:34.000" end="00:00:39.360" style="s2">the dog we won&#39;t have is now one i would</p>
+<p begin="00:00:37.600" end="00:00:42.879" style="s2">not choose</p>
+<p begin="00:00:39.360" end="00:00:44.719" style="s2">the daughter we won&#39;t pray still waits</p>
+<p begin="00:00:42.879" end="00:00:47.200" style="s2">for you</p>
+<p begin="00:00:44.719" end="00:00:49.840" style="s2">the girl i won&#39;t be</p>
+<p begin="00:00:47.200" end="00:00:55.120" style="s2">is the one that&#39;s yours</p>
+<p begin="00:00:49.840" end="00:00:56.330" style="s2">i hope you shortly find what you long</p>
+<p begin="00:00:55.120" end="00:01:03.820" style="s2">for</p>
+<p begin="00:00:56.330" end="00:01:03.820" style="s2">[Music]</p>
+<p begin="00:01:05.920" end="00:01:12.880" style="s2">two years and some change</p>
+<p begin="00:01:08.880" end="00:01:16.720" style="s2">isn&#39;t it strange you&#39;re a full-fledged</p>
+<p begin="00:01:12.880" end="00:01:19.600" style="s2">socialist that go by a new name</p>
+<p begin="00:01:16.720" end="00:01:22.880" style="s2">a filthy joke that won&#39;t</p>
+<p begin="00:01:19.600" end="00:01:27.360" style="s2">burrow in the corner of your smirking</p>
+<p begin="00:01:22.880" end="00:01:31.600" style="s2">lips i mourn it to this day</p>
+<p begin="00:01:27.360" end="00:01:35.520" style="s2">a story we won&#39;t tell is my greatest</p>
+<p begin="00:01:31.600" end="00:01:38.000" style="s2">fantasy the passion i won&#39;t feel again</p>
+<p begin="00:01:35.520" end="00:01:41.520" style="s2">isn&#39;t lost on me</p>
+<p begin="00:01:38.000" end="00:01:46.240" style="s2">the sun you never wanted is the one your</p>
+<p begin="00:01:41.520" end="00:01:48.770" style="s2">father left and the mother i won&#39;t be</p>
+<p begin="00:01:46.240" end="00:01:51.879" style="s2">probably for the best</p>
+<p begin="00:01:48.770" end="00:01:51.879" style="s2">[Music]</p>
+<p begin="00:01:53.960" end="00:01:57.180" style="s2">[Music]</p>
+<p begin="00:01:57.680" end="00:02:01.799" style="s2">i&#39;m sure she&#39;s beautiful</p>
+<p begin="00:02:08.000" end="00:02:12.300" style="s2">but what</p>
+<p begin="00:02:09.840" end="00:02:22.330" style="s2">we need</p>
+<p begin="00:02:12.300" end="00:02:22.330" style="s2">[Music]</p>
+<p begin="00:02:29.599" end="00:02:31.680" style="s2">you</p>
+</div>
+</body>
+</tt>

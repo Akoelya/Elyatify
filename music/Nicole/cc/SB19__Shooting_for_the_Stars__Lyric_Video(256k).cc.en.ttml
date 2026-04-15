@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<tt xml:lang="en" xmlns="http://www.w3.org/ns/ttml" xmlns:ttm="http://www.w3.org/ns/ttml#metadata" xmlns:tts="http://www.w3.org/ns/ttml#styling" xmlns:ttp="http://www.w3.org/ns/ttml#parameter" ttp:profile="http://www.w3.org/TR/profile/sdp-us" >
+<head>
+<styling>
+<style xml:id="s1" tts:textAlign="center" tts:extent="90% 90%" tts:origin="5% 5%" tts:displayAlign="after"/>
+<style xml:id="s2" tts:fontSize=".72c" tts:backgroundColor="black" tts:color="white"/>
+</styling>
+<layout>
+<region xml:id="r1" style="s1"/>
+</layout>
+</head>
+<body region="r1">
+<div>
+<p begin="00:00:02.320" end="00:00:06.400" style="s2">Starin’ up at the sky When <br />I&#39;m reaching out I can feel it </p>
+<p begin="00:00:06.400" end="00:00:10.640" style="s2">Feeling like I can fly<br />And I&#39;m calling out to my spirit</p>
+<p begin="00:00:10.640" end="00:00:18.560" style="s2">I saw the light in the distance<br />I found that one in a million</p>
+<p begin="00:00:18.560" end="00:00:22.640" style="s2">I held on to my sanity<br />‘Cos I really thought I might lose it </p>
+<p begin="00:00:22.640" end="00:00:26.800" style="s2">Got to hold of my destiny When <br />I realized I could choose it </p>
+<p begin="00:00:26.800" end="00:00:30.569" style="s2">I found my way when<br />I found my wavelength </p>
+<p begin="00:00:30.819" end="00:00:35.920" style="s2">I found my strength inside</p>
+<p begin="00:00:35.920" end="00:00:44.080" style="s2">My dreams at night Stay till I wake<br />I stay in my bag all day </p>
+<p begin="00:00:44.080" end="00:00:50.240" style="s2">Found my direction<br />Only way up</p>
+<p begin="00:00:50.240" end="00:00:54.715" style="s2">I’ve been shooting for the stars<br />Aimin’ high</p>
+<p begin="00:00:54.757" end="00:00:58.802" style="s2">The universe is ours<br />Yours and mine</p>
+<p begin="00:00:59.136" end="00:01:03.098" style="s2">Hop up on this rocket, uh<br />Nothing&#39;s gonna stop it, no</p>
+<p begin="00:01:03.223" end="00:01:07.393" style="s2">Shooting for the stars, aimin’ high</p>
+<p begin="00:01:07.574" end="00:01:09.061" style="s2">High</p>
+<p begin="00:01:09.353" end="00:01:11.605" style="s2">Ready, aim, fire, shoot</p>
+<p begin="00:01:11.872" end="00:01:13.190" style="s2">High </p>
+<p begin="00:01:13.482" end="00:01:15.400" style="s2">Ready, aim, fire, shoot</p>
+<p begin="00:01:15.609" end="00:01:17.402" style="s2">Hop up on this rocket, uh</p>
+<p begin="00:01:17.420" end="00:01:19.420" style="s2">Nothing&#39;s gonna stop it, no</p>
+<p begin="00:01:19.522" end="00:01:23.449" style="s2">Shooting for the stars, aimin’ high </p>
+<p begin="00:01:23.640" end="00:01:27.577" style="s2">Looking up at the sun, and I am<br />Charging up for my journey </p>
+<p begin="00:01:27.690" end="00:01:31.581" style="s2">I&#39;ve been low, I&#39;ve been down and out<br />But I&#39;m hustling so I ain&#39;t worried </p>
+<p begin="00:01:31.699" end="00:01:35.001" style="s2">I see the light in the distance </p>
+<p begin="00:01:35.216" end="00:01:39.213" style="s2">I ain&#39;t never gonna stop <br />No, not until I&#39;m on top </p>
+<p begin="00:01:39.213" end="00:01:40.881" style="s2">Ohhhh</p>
+<p begin="00:01:40.881" end="00:01:44.718" style="s2">My dreams at night <br />Stay till I wake </p>
+<p begin="00:01:44.863" end="00:01:48.763" style="s2">I stay in my bag all day </p>
+<p begin="00:01:48.952" end="00:01:50.952" style="s2">Found my direction</p>
+<p begin="00:01:50.952" end="00:01:54.935" style="s2">Only way up</p>
+<p begin="00:01:55.072" end="00:01:57.687" style="s2">I’ve been shooting for the stars </p>
+<p begin="00:01:57.691" end="00:01:59.691" style="s2">Aimin’ high</p>
+<p begin="00:01:59.859" end="00:02:03.984" style="s2">The universe is ours<br />Yours and mine</p>
+<p begin="00:02:04.163" end="00:02:06.163" style="s2">Hop up on this rocket, uh</p>
+<p begin="00:02:06.368" end="00:02:08.368" style="s2">Nothing&#39;s gonna stop it, no</p>
+<p begin="00:02:08.441" end="00:02:12.200" style="s2">Shooting for the stars, aimin’ high</p>
+<p begin="00:02:12.863" end="00:02:14.243" style="s2">High</p>
+<p begin="00:02:14.285" end="00:02:16.285" style="s2">Ready, aim, fire, shoot</p>
+<p begin="00:02:16.729" end="00:02:18.164" style="s2">High</p>
+<p begin="00:02:18.437" end="00:02:20.624" style="s2">Ready, aim, fire, shoot </p>
+<p begin="00:02:20.662" end="00:02:22.552" style="s2">Hop up on this rocket, uh</p>
+<p begin="00:02:22.607" end="00:02:24.502" style="s2">Nothing&#39;s gonna stop it, no</p>
+<p begin="00:02:24.587" end="00:02:28.381" style="s2">Shooting for the stars, aimin’ high</p>
+<p begin="00:02:28.444" end="00:02:32.551" style="s2">To the stars</p>
+<p begin="00:02:32.551" end="00:02:38.598" style="s2">Ain’t no stopping now</p>
+<p begin="00:02:38.656" end="00:02:41.768" style="s2">I want to take you into the night</p>
+<p begin="00:02:41.895" end="00:02:43.728" style="s2">Over the moon</p>
+<p begin="00:02:43.829" end="00:02:47.314" style="s2">Baskin’ in twilight</p>
+<p begin="00:02:48.105" end="00:02:52.652" style="s2">I’ve been shooting for the stars<br />Aimin’ high</p>
+<p begin="00:02:52.813" end="00:02:56.948" style="s2">The universe is ours<br />Yours and mine</p>
+<p begin="00:02:56.948" end="00:02:58.948" style="s2">Hop up on this rocket</p>
+<p begin="00:02:58.948" end="00:03:00.826" style="s2">Nothing&#39;s gonna stop it</p>
+<p begin="00:03:00.994" end="00:03:05.080" style="s2">Shooting for the stars, aimin’ high</p>
+<p begin="00:03:05.284" end="00:03:08.917" style="s2">Shooting for the stars, aimin’ high</p>
+<p begin="00:03:09.256" end="00:03:13.087" style="s2">The universe is ours<br />Yours and mine</p>
+<p begin="00:03:13.128" end="00:03:15.381" style="s2">Hop up on this rocket, uh</p>
+<p begin="00:03:15.523" end="00:03:17.466" style="s2">Nothing&#39;s gonna stop it, no</p>
+<p begin="00:03:17.466" end="00:03:21.636" style="s2">Shooting for the stars, aimin’ high</p>
+<p begin="00:03:21.810" end="00:03:23.221" style="s2">High</p>
+<p begin="00:03:23.345" end="00:03:25.345" style="s2">Ready, aim, fire, shoot</p>
+<p begin="00:03:26.089" end="00:03:27.349" style="s2">High</p>
+<p begin="00:03:27.455" end="00:03:29.455" style="s2">Ready, aim, fire, shoot</p>
+<p begin="00:03:29.709" end="00:03:31.709" style="s2">Hop up on this rocket, uh</p>
+<p begin="00:03:31.807" end="00:03:33.807" style="s2">Nothing&#39;s gonna stop it, no</p>
+<p begin="00:03:33.882" end="00:03:37.859" style="s2">Shooting for the stars, aimin’ high </p>
+</div>
+</body>
+</tt>
